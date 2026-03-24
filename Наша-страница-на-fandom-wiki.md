@@ -2,4 +2,4 @@
 
 ***
 
-_Ссылка на вики:_ https://tangerine.fandom.com/ru/wiki/Tangerine_%D0%92%D0%B8%D0%BA%D0%B8
+_Ссылка на вики: https://tangerine.fandom.com/ru/wiki/Tangerine_%D0%92%D0%B8%D0%BA%D0%B8_
